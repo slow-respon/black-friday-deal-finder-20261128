@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday Deal Finder 2026</title>
+<meta name="description" content="44 real Black Friday deals, each checked at its store on 28 Nov 2026, with an honest is-it-really-a-deal signal and cross-store prices.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap site-in">
+    <a class="brand" href="#/">Bargain Beacon</a>
+    <span class="tag">Black Friday Deal Finder · 2026</span>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>Real Black Friday deals, checked today.</h1>
+    <p class="hero-sub">Every price below was read at its store or in a deals source that names the store on 28 Nov 2026 — with an honest signal for whether it is really a deal.</p>
+    <p class="hero-stats" id="checked-line">Loading deals…</p>
+  </div>
+</section>
+<section class="toolbar wrap" aria-label="Search and filters">
+  <div class="search-row">
+    <input id="search" type="search" placeholder="Search products, stores, categories…" aria-label="Search deals" autocomplete="off">
+    <select id="sort" aria-label="Sort deals">
+      <option value="best">Sort: Best deals first</option>
+      <option value="discount">Sort: Biggest discount</option>
+      <option value="saving">Sort: Biggest saving ($)</option>
+      <option value="price-low">Sort: Lowest price</option>
+      <option value="price-high">Sort: Highest price</option>
+    </select>
+  </div>
+  <div class="toolbar-foot">
+    <span id="count-line"></span>
+    <span class="foot-actions">
+      <button type="button" id="filter-toggle" class="link-btn">Show filters</button>
+      <button type="button" id="clear-filters" class="link-btn">Clear all filters</button>
+    </span>
+  </div>
+  <div id="filter-panel">
+  <div class="filter-group"><span class="filter-label">Category</span><div class="chips" id="category-row"></div></div>
+  <div class="filter-row">
+    <div class="filter-group"><span class="filter-label">Store</span><select id="store" aria-label="Filter by store"></select></div>
+    <div class="filter-group"><span class="filter-label">Discount</span><div class="chips" id="minpct-row"></div></div>
+    <div class="filter-group"><span class="filter-label">Deal signal</span><div class="chips" id="signal-row"></div></div>
+  </div>
+  </div>
+</section>
+<main id="app" class="wrap"></main>
+<footer class="wrap foot">
+  <h2>How Bargain Beacon works</h2>
+  <p><strong>Checked, not scraped.</strong> Each deal's price was read on 28 Nov 2026 at the store named, or in a deals roundup that names that store (The Verge's Black Friday guide, updated 28 Nov 2026; Benzinga via TradingView, 27 Nov 2026). Every card shows when its price was checked and where it was read. Prices can change — verify at the store before you buy.</p>
+  <p><strong>Deal Score (0–100).</strong> Discount % + 10 for a verified new low + 5 when you save $100 or more, capped at 100. The signal is separate from the score: <em>New low</em> means the source calls it the lowest price seen; <em>Strong deal</em> is 40% or more off list; <em>Good deal</em> is 25–39% off; <em>Routine sale</em> is under 25% — a real discount, just a modest one.</p>
+  <p><strong>Compare before you buy.</strong> Open any deal to see the same product's price at other stores, side by side, with the lowest marked.</p>
+  <p class="fine">Bargain Beacon is an independent deal finder built for Black Friday 2026. Store names and product names belong to their owners; links go to the stores themselves. This site loads nothing from the network — every deal lives in its own files.</p>
+</footer>
+</body>
+</html>
